@@ -1,0 +1,6 @@
+{
+  "name": "FEYBOARD",
+  "description": "Musical system keyboard with guitar key sounds, looping video backgrounds, ringtone studio, and 45 custom typing features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
